@@ -1,12 +1,23 @@
-# sonoradaw.com
+# Sonora DAW website
 
-The website of **Sonora DAW**, a free, open-source music studio. Live at <https://sonoradaw.com>.
+The site presents the studio, plays the current sound demos and links to the official DAW and plug-in installers. Visit [sonoradaw.com](https://sonoradaw.com/) or [download Sonora DAW](https://sonoradaw.com/download.html).
 
-Plain static HTML and CSS: no build step, no framework, no external fonts or scripts, no tracking. GitHub Pages serves
-this repository as is. Every screenshot is Sonora's own interface.
+## Preview locally
 
-Look at it locally with `python3 -m http.server 8794`, then open <http://localhost:8794/>. `python3 check_links.py`
-fails on a broken local link, image or `#anchor`.
+Run these commands from the directory containing this README, then open <http://localhost:8794/>.
 
-© 2026 Wellington Chaves (Lordillusions). Ableton and Live are trademarks of Ableton AG; Sonora is an independent
-project, not affiliated with or endorsed by Ableton.
+```bash
+python3 check_links.py
+python3 -m http.server 8794
+```
+
+## Content and publishing
+
+- `index.html#studio-demo` plays the 20-second **Sonora DAW Demo** psytrance session at 146 BPM. The ten product cards under `download.html#plugins` each have a sound demo, English captions, an interface image and an installer link.
+- `assets/demos/` contains H.264/AAC MP4s and matching WebVTT files. Posters, studio screenshots and the social preview are in `assets/img/`. Update the clip, captions, poster and descriptive copy together.
+- The pages are static HTML with shared CSS and JavaScript. The download page selects the current platform where it can. GoatCounter records visits and installer clicks. The FAQ describes website and app privacy separately.
+- Update versioned download links to match the files attached to [Sonora Releases](https://github.com/lordillusions/sonora/releases). Keep updater feeds and pack catalogue signatures paired with their release artifacts.
+- The [Sonora source repository](https://github.com/lordillusions/sonora) includes the website in `site/`. The [website repository](https://github.com/lordillusions/sonora-site) serves the published files from its root via GitHub Pages and the custom domain.
+- Maintain the language links between the English, Portuguese and Spanish comparison pages. Add new pages to `sitemap.xml` and check their canonical URLs and Open Graph metadata.
+
+© 2026 Wellington Chaves (Lordillusions). Ableton and Live are trademarks of Ableton AG. Sonora is an independent project.
