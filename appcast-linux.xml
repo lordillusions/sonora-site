@@ -3,24 +3,24 @@
   <channel>
     <title>Sonora</title>
     <item>
-      <title>Sonora 0.1.63</title>
-      <pubDate>Thu, 17 Dec 2026 06:35:48 GMT</pubDate>
+      <title>Sonora 0.1.64</title>
+      <pubDate>Thu, 17 Dec 2026 06:54:02 GMT</pubDate>
       <link>https://sonoradaw.com/download.html</link>
-      <sparkle:version>0.1.63</sparkle:version>
-      <sparkle:shortVersionString>0.1.63</sparkle:shortVersionString>
-      <description><![CDATA[<p>Sonora 0.1.63. <a href="https://github.com/lordillusions/sonora/releases/tag/v0.1.63">What is new in this version</a>.</p>]]></description>
-      <enclosure url="https://github.com/lordillusions/sonora/releases/download/v0.1.63/Sonora-0.1.63-x86_64.AppImage" length="25057784" type="application/octet-stream" sparkle:os="linux-x64-appimage"
-                 sparkle:edSignature="H6k/d2spY1X/qhWmdq8HnD574RpWCOIp1Dgj5q//4K4nBDxA1OVwwSw7V443hQU+yrI1fbtMQ47MDo4L6jwWCw=="/>
+      <sparkle:version>0.1.64</sparkle:version>
+      <sparkle:shortVersionString>0.1.64</sparkle:shortVersionString>
+      <description><![CDATA[<p>Sonora 0.1.64. <a href="https://github.com/lordillusions/sonora/releases/tag/v0.1.64">What is new in this version</a>.</p>]]></description>
+      <enclosure url="https://github.com/lordillusions/sonora/releases/download/v0.1.64/Sonora-0.1.64-x86_64.AppImage" length="25053688" type="application/octet-stream" sparkle:os="linux-x64-appimage"
+                 sparkle:edSignature="/AJJukawHjgym+6PHMD0li9EOepRsECS/MtzSN83js+A3h6FhZdK6nCQlNoFd2W3v0huCWRNd7Pk9zIvmn2mAA=="/>
     </item>
     <item>
-      <title>Sonora 0.1.63</title>
-      <pubDate>Thu, 17 Dec 2026 06:35:48 GMT</pubDate>
+      <title>Sonora 0.1.64</title>
+      <pubDate>Thu, 17 Dec 2026 06:54:02 GMT</pubDate>
       <link>https://sonoradaw.com/download.html</link>
-      <sparkle:version>0.1.63</sparkle:version>
-      <sparkle:shortVersionString>0.1.63</sparkle:shortVersionString>
-      <description><![CDATA[<p>Sonora 0.1.63. <a href="https://github.com/lordillusions/sonora/releases/tag/v0.1.63">What is new in this version</a>.</p>]]></description>
-      <enclosure url="https://github.com/lordillusions/sonora/releases/download/v0.1.63/sonora_0.1.63_amd64.deb" length="15614254" type="application/octet-stream" sparkle:os="linux-x64-deb"
-                 sparkle:edSignature="2O5/xNwzWX24UirAc2lIcRDAhkPAfUyRDiHEbgtoX4hvWq/gbT1uNBhs/VF7gMyLluQbYxVXEWBu+nEz8LV8Ag=="/>
+      <sparkle:version>0.1.64</sparkle:version>
+      <sparkle:shortVersionString>0.1.64</sparkle:shortVersionString>
+      <description><![CDATA[<p>Sonora 0.1.64. <a href="https://github.com/lordillusions/sonora/releases/tag/v0.1.64">What is new in this version</a>.</p>]]></description>
+      <enclosure url="https://github.com/lordillusions/sonora/releases/download/v0.1.64/sonora_0.1.64_amd64.deb" length="15614424" type="application/octet-stream" sparkle:os="linux-x64-deb"
+                 sparkle:edSignature="X/gZw1Iix72MjKod69dCdLNS+g76rs413t/hnWOt1XohOuIMb8GkCpQ96goiI4W9wRMZv0zvKucllfJ56GXqBA=="/>
     </item>
   </channel>
 </rss>
